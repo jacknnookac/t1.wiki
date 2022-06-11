@@ -3,8 +3,6 @@
 <p align="center">
   <img alt="aaa" src="https://raw.githubusercontent.com/onevcat/Kingfisher/master/images/logo.png" height="30%" width="30%">
 </p>
-
-
 ## Home
 
 * [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
